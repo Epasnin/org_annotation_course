@@ -4,12 +4,12 @@
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=8G
 #SBATCH --time=01:00:00
-#SBATCH --output=/data/users/epasnin/annotation_course/logs/%x_%j.out
-#SBATCH --error=/data/users/epasnin/annotation_course/logs/%x_%j.err
+#SBATCH --output=/data/users/epasnin/org_annotation_course/logs/%x_%j.out
+#SBATCH --error=/data/users/epasnin/org_annotation_course/logs/%x_%j.err
 
 set -euo pipefail
 
-WORKDIR=/data/users/epasnin/annotation_course
+WORKDIR=/data/users/epasnin/org_annotation_course
 COURSEDIR=/data/courses/genome_annotation_resources/2026
 
 GENOME=assembly.fasta

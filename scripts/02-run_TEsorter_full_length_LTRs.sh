@@ -10,7 +10,7 @@
 set -euo pipefail
 
 COURSEDIR=/data/courses/genome_annotation_resources/2026
-WORKDIR=/data/users/epasnin/annotation_course 
+WORKDIR=/data/users/epasnin/org_annotation_course
 # Use the intact-element FASTA
 # Edit these two input paths to match your assembly's filename.
 RAW="$WORKDIR/output/EDTA"
