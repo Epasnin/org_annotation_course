@@ -5,16 +5,14 @@
 #SBATCH --cpus-per-task=20
 #SBATCH --mem=96G
 #SBATCH --time=6-00:00:00
-#SBATCH --mail-user=emma.pasnin@students.unibe.ch
-#SBATCH --mail-type=END,FAIL
-#SBATCH --output=/data/users/epasnin/annotation_course/logs/%x_%j.out
-#SBATCH --error=/data/users/epasnin/annotation_course/logs/%x_%j.err
+#SBATCH --output=/data/users/epasnin/org_annotation_course/logs/%x_%j.out
+#SBATCH --error=/data/users/epasnin/org_annotation_course/logs/%x_%j.err
 
 # Stop on failed commands, unset variables, or failures within pipelines.
 set -euo pipefail
 
 COURSEDIR=/data/courses/genome_annotation_resources/2026
-WORKDIR=/data/users/epasnin/annotation_course  
+WORKDIR=/data/users/epasnin/org_annotation_course  
 ASSEMBLYDIR=/data/users/epasnin/assembly_annotation_course
 GENOME="$ASSEMBLYDIR/assemblies/flye/assembly.fasta" 
 GENOME="$(readlink -f "$GENOME")"  # Bind the real assembly when using a symlink.
